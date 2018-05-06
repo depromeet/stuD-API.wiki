@@ -27,7 +27,7 @@
 * **Success Response:**
 
   * **Code:** 200 <br />
-    **Header:** `Authorization: <token>
+    **Header:** `Authorization: <token>`
  
 * **Error Response:**
 

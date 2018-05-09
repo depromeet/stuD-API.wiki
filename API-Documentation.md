@@ -76,23 +76,23 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
-    **Content:** `{ <br />
-      data: [ <br />
-        "scheduleId": 2, <br />
-        "name": "디자인 패턴 스터디", <br />
-        "description": "다양한 디자인 패턴을 공부하고 서로 발표하는 스터디입니다.", <br />
-        "leader": "조성빈", <br />
-        "attendMembers": [ <br />
-          "김태성", <br />
-          "마현지", <br />
-          "정소연" <br />
-        ], <br />
-        "notAttendMembers": [ <br />
-          "양정안" <br />
-        ] <br />
-      ] <br />
-    }`
+  * **Code:** 200
+    **Content:** ```{
+      data: [
+        "scheduleId": 2,
+        "name": "디자인 패턴 스터디",
+        "description": "다양한 디자인 패턴을 공부하고 서로 발표하는 스터디입니다.",
+        "leader": "조성빈",
+        "attendMembers": [
+          "김태성",
+          "마현지",
+          "정소연"
+        ],
+        "notAttendMembers": [
+          "양정안"
+        ]
+      ]
+    }```
  
 * **Error Response:**
 

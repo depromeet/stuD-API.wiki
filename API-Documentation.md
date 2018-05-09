@@ -62,7 +62,7 @@
 
   `GET`
   
-*  **URL Params**
+* **URL Params**
 
   **Required:**
  
@@ -78,25 +78,24 @@
 
   * **Code:** 200 <br />
     **Content:**
-
-  ```
-    {
-      data: [
-        "scheduleId": 2,
-        "name": "디자인 패턴 스터디",
-        "description": "다양한 디자인 패턴을 공부하고 서로 발표하는 스터디입니다.",
-        "leader": "조성빈",
-        "attendMembers": [
-          "김태성",
-          "마현지",
-          "정소연"
-        ],
-        "notAttendMembers": [
-          "양정안"
+    ```
+      {
+        data: [
+          "scheduleId": 2,
+          "name": "디자인 패턴 스터디",
+          "description": "다양한 디자인 패턴을 공부하고 서로 발표하는 스터디입니다.",
+          "leader": "조성빈",
+          "attendMembers": [
+            "김태성",
+            "마현지",
+            "정소연"
+          ],
+          "notAttendMembers": [
+            "양정안"
+          ]
         ]
-      ]
-    }
-  ```
+      }
+    ```
  
 * **Error Response:**
 

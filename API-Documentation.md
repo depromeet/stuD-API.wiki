@@ -88,10 +88,12 @@
           "attendMembers": [
             "김태성",
             "마현지",
-            "정소연"
           ],
           "notAttendMembers": [
             "양정안"
+          ],
+          "guestMembers": [
+            "정소연"
           ]
         ]
       }

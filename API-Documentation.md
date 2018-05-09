@@ -76,8 +76,9 @@
 
 * **Success Response:**
 
-  * **Code:** 200
-    **Content:** ```{
+  * **Code:** 200 <br />
+    **Content:**
+  ```{
       data: [
         "scheduleId": 2,
         "name": "디자인 패턴 스터디",

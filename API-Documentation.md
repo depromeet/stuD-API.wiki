@@ -78,7 +78,7 @@
 
   * **Code:** 200 <br />
     **Content:**
-    ```
+    ```javascript
       {
         data: [
           "scheduleId": 2,

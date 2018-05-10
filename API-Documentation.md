@@ -26,7 +26,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 200 OK <br />
     **Header:** `Authorization: Bearer <token>`
  
 * **Error Response:**
@@ -76,7 +76,7 @@
 
 * **Success Response:**
 
-  * **Code:** 200 <br />
+  * **Code:** 200 OK <br />
     **Content:**
     ```javascript
       {
@@ -113,6 +113,69 @@
         year: 2018,
         month: 5,
         week: 1
+      },
+      success: function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+
+**스터디 참석 여부 설정**
+----
+  스터디에 참석할 지, 불참할 지 결정한다.
+
+* **URL**
+
+  /schedule/{scheduleId}/attendance
+
+* **Method**
+
+  `GET`
+  
+* **URL Params**
+
+  **Required:**
+ 
+  `scheduleId=[integer]`
+
+* **Data Params**
+
+  **Data Type:**
+
+  JSON
+
+  **Required:**
+ 
+  `attendanceCode=[integer]`
+  (1: 참석, 3: 불참)
+
+* **Success Response:**
+
+  * **Code:** 200 OK
+ 
+* **Error Response:**
+
+  * **Code:** 401 Unauthorized
+
+  * **Code:** 400 Bad Request <br />
+    **Content:**
+    ```javascript
+      {
+        error: {
+          "message": "이미 확정된 출석입니다."
+        }
+      }
+    ```
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: '/schedule/2/attendance',
+      type: 'post',
+      data: {
+        attendanceCode: 1
       },
       success: function(r) {
         console.log(r);

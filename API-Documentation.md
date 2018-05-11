@@ -132,7 +132,7 @@
 
 * **Method**
 
-  `GET`
+  `POST`
   
 * **URL Params**
 
@@ -178,6 +178,51 @@
       data: {
         attendanceCode: 1
       },
+      success: function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+
+**스터디 가입**
+----
+  스터디에 가입한다.
+
+* **URL**
+
+  /studies/{studyId}/join
+
+* **Method**
+
+  `POST`
+  
+* **URL Params**
+
+  **Required:**
+ 
+  `studyId=[integer]`
+
+* **Data Params**
+
+  **Data Type:**
+
+   None
+
+* **Success Response:**
+
+  * **Code:** 200 OK
+ 
+* **Error Response:**
+
+  * **Code:** 401 Unauthorized
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: '/studies/3/join',
+      type: 'post',
       success: function(r) {
         console.log(r);
       }

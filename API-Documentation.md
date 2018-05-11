@@ -56,7 +56,7 @@
 
 * **URL**
 
-  /schedule
+  /schedules
 
 * **Method**
 
@@ -128,7 +128,7 @@
 
 * **URL**
 
-  /schedule/{scheduleId}/attendance
+  /schedules/{scheduleId}/attendance
 
 * **Method**
 

@@ -228,3 +228,69 @@
       }
     });
   ```
+
+
+**스터디별 주간 출석 현황 조회**
+----
+  스터디별 주간 출석 현황을 조회한다.
+
+* **URL**
+
+  /schedules/{scheduleId}/attendance
+
+* **Method**
+
+  `GET`
+  
+* **URL Params**
+
+  **Required:**
+ 
+  `scheduleId=[integer]`
+  `year=[integer]`
+  `month=[integer]`
+  `week=[integer]`
+
+* **Data Params**
+
+  **Data Type:**
+
+   None
+
+* **Success Response:**
+
+  * **Code:** 200 OK <br />
+    **Content:**
+    ```javascript
+      {
+        data: [
+          {
+            "memberId": 1,
+            "memberName": "조성빈",
+            "attendanceCode": 1,
+            "isGuest": false
+          }
+        ]
+      }
+    ```
+ 
+* **Error Response:**
+
+  * **Code:** 401 Unauthorized
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: '/schedules/5/attendance',
+      type: 'get',
+      data: {
+        year: 2018,
+        month: 5,
+        week: 2
+      },
+      success: function(r) {
+        console.log(r);
+      }
+    });
+  ```

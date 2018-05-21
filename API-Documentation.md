@@ -95,7 +95,8 @@
           ],
           "guestMembers": [
             "정소연"
-          ]
+          ],
+          "isLeader": true
         ]
       }
     ```

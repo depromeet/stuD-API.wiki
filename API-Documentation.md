@@ -206,8 +206,6 @@
 
 * **Data Params**
 
-  **Data Type:**
-
    None
 
 * **Success Response:**
@@ -253,8 +251,6 @@
   `week=[integer]`
 
 * **Data Params**
-
-  **Data Type:**
 
    None
 
@@ -316,8 +312,6 @@
   `memberId=[integer]`
 
 * **Data Params**
-
-  **Data Type:**
 
    None
 

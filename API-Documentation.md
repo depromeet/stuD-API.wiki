@@ -233,7 +233,7 @@
 
 **스터디별 주간 출석 현황 조회**
 ----
-  스터디별 주간 출석 현황을 조회한다.
+  스터디별 주간 출석 현황을 반환한다.
 
 * **URL**
 
@@ -290,6 +290,73 @@
         month: 5,
         week: 2
       },
+      success: function(r) {
+        console.log(r);
+      }
+    });
+  ```
+
+
+**내 정보 조회**
+----
+  나의 정보와 가입 스터디, 출석 현황을 반환한다.
+
+* **URL**
+
+  /members/{memberId}
+
+* **Method**
+
+  `GET`
+  
+* **URL Params**
+
+  **Required:**
+ 
+  `memberId=[integer]`
+
+* **Data Params**
+
+  **Data Type:**
+
+   None
+
+* **Success Response:**
+
+  * **Code:** 200 OK <br />
+    **Content:**
+    ```javascript
+      {
+        data: [
+          {
+            "memberId": 1,
+            "joinedStudy": "디자인패턴 스터디",
+            "attendedCount": 3,
+            "lateCount": 0,
+            "notAttendedCount": 1,
+            "schedules": [
+              {
+                "name": "디자인패턴 스터디",
+                "startAt": "2018-05-05T05:00:00.000+0000",
+                "attendanceCode": 1,
+                "isGuest": false
+              }
+            ],
+          }
+        ]
+      }
+    ```
+ 
+* **Error Response:**
+
+  * **Code:** 401 Unauthorized
+
+* **Sample Call:**
+
+  ```javascript
+    $.ajax({
+      url: '/members/1',
+      type: 'get',
       success: function(r) {
         console.log(r);
       }
